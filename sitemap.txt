@@ -43,6 +43,9 @@ https://scryuser-main.github.io/blog/backup-local-whatsapp-exportar-importar.htm
 https://scryuser-main.github.io/blog/visualizacao-unica-parou-de-funcionar-whatsapp-web.html
 https://scryuser-main.github.io/blog/comando-vv-visualizacao-unica-nao-funciona.html
 https://scryuser-main.github.io/blog/texto-visualizacao-unica-whatsapp.html
+https://scryuser-main.github.io/blog/recuperar-conversa-apagada-whatsapp.html
+https://scryuser-main.github.io/blog/visualizacao-unica-nao-abre.html
+https://scryuser-main.github.io/blog/espelhar-whatsapp-no-pc.html
 https://scryuser-main.github.io/blog/guardar-fotos-una-sola-vez-whatsapp-es.html
 https://scryuser-main.github.io/blog/ver-una-sola-vez-whatsapp-web-pc-es.html
 https://scryuser-main.github.io/blog/apps-gratis-guardar-estados-riesgos-es.html
@@ -60,4 +63,9 @@ https://scryuser-main.github.io/blog/mensajes-eliminados-grupo-whatsapp-es.html
 https://scryuser-main.github.io/blog/recuperar-audio-eliminado-whatsapp-es.html
 https://scryuser-main.github.io/blog/descargar-estados-whatsapp-pc-es.html
 https://scryuser-main.github.io/blog/revisar-dispositivos-vinculados-whatsapp-es.html
+https://scryuser-main.github.io/blog/ver-estados-sin-que-sepan-es.html
+https://scryuser-main.github.io/blog/copia-seguridad-whatsapp-pc-es.html
+https://scryuser-main.github.io/blog/recuperar-foto-eliminada-whatsapp-es.html
+https://scryuser-main.github.io/blog/mensaje-editado-whatsapp-ver-original-es.html
+https://scryuser-main.github.io/blog/exportar-chat-whatsapp-es.html
 https://scryuser-main.github.io/terms.html
